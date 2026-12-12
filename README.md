@@ -1,16 +1,14 @@
 ## Profile
 
-I am an electronics engineering graduate focusing intensively on cultivating cross-domain expertise and learning to do what I love the most: understanding how things work.
+Crypto trading infrastructure and full-stack systems engineer. I design and ship the execution, market-data, and terminal systems behind live derivatives products.
 
-I have a track record of over five years working with startups, research labs and industry in leadership and freelance capacities to develop products in healthcare, environment, governance & finance with my contributions across Full Stack Development, Web3, IoT, Embedded Systems & AI. Also, I am interested in pop-up cities and network states.
+Lead engineer behind [Loris Tools](https://loris.tools) (40k+ MAU, 40+ CEX and perp DEX venues) and [HyperZap](https://hyperzap.xyz). The work covers self-custodial multi-venue execution, ClickHouse market-data pipelines, a Rust/Egui WebAssembly trading terminal, and zero-trust cloud architecture.
 
-Currently, I’m a Quantitative Developer at <a href="https://www.sqs.cx/">SQS Trading</a>, where I build tools for institutional-grade crypto market making. 
+Previously: full-stack Web3 at Globe & Citizen, ETH and Solana grant work at CTRLDefi, Uniswap Hook Incubator, and earlier embedded and IoT systems.
 
-I have taken up projects as an independent contractor in software development, web3, embedded electronics and robotics, managed teams across the globe and have successfully completed 10+ projects.
+Available for remote full-time and contract roles.
 
-## You can reach me through
-
-Email: dasarathg68@gmail.com
-
-LinkedIn: https://www.linkedin.com/in/dasarathg68/
-
+- Portfolio: https://dasarathg68.xyz
+- Hiring brief: https://dasarathg68.xyz/hire
+- Email: dasarathg68@gmail.com
+- LinkedIn: https://www.linkedin.com/in/dasarathg68
