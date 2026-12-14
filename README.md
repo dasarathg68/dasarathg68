@@ -2,7 +2,7 @@
 
 Crypto trading infrastructure and full-stack systems engineer. I design and ship the execution, market-data, and terminal systems behind live derivatives products.
 
-Lead engineer behind [Loris Tools](https://loris.tools) (40k+ MAU, 40+ CEX and perp DEX venues) and [HyperZap](https://hyperzap.xyz). The work covers self-custodial multi-venue execution, ClickHouse market-data pipelines, a Rust/Egui WebAssembly trading terminal, and zero-trust cloud architecture.
+Founding engineer behind [Loris Tools](https://loris.tools) (40k+ MAU, 40+ CEX and perp DEX venues) and [HyperZap](https://hyperzap.xyz). The work covers self-custodial multi-venue execution, ClickHouse market-data pipelines, a Rust/Egui WebAssembly trading terminal, and zero-trust cloud architecture.
 
 Previously: full-stack Web3 at Globe & Citizen, ETH and Solana grant work at CTRLDefi, Uniswap Hook Incubator, and earlier embedded and IoT systems.
 
